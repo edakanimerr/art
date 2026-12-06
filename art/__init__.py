@@ -10,3 +10,8 @@ from .params import ART_VERSION, FONT_NAMES, ART_NAMES, DECORATION_NAMES, DEFAUL
 from .params import ART_COUNTER, FONT_COUNTER, DECORATION_COUNTER
 from .params import NON_ASCII_ARTS, NON_ASCII_FONTS, ASCII_FONTS, ASCII_ARTS
 __version__ = ART_VERSION
+
+
+def hello_wsb(name="WSB"):
+    """Custom feature: returns a greeting from my fork."""
+    return f"Hello {name}, this feature comes from my forked branch!"
