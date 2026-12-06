@@ -14,4 +14,4 @@ __version__ = ART_VERSION
 
 def hello_wsb(name="WSB"):
     """Custom feature: returns a greeting from my fork."""
-    return f"Hello {name}, this feature comes from my forked branch!"
+    return f"Hi!  {name}, this feature comes from my forked branch!"
